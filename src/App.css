@@ -1,0 +1,42 @@
+body{
+  background-color: #ada192;
+}
+
+.box {
+  border-radius: 20px;
+  background-color:#98c377;
+  padding: 20px;
+  width: 600px;
+  height: var(--boxHeight,250px);
+  align-items: left;
+}
+
+#div1{
+    display: flex;
+    justify-content: center;
+    gap: 20px; 
+    align-items: center;
+}
+
+#div2{
+    display: flex;
+    justify-content: center;
+    padding-bottom: 100px;
+    gap: 20px; 
+    align-items: center;
+    border: line;
+}
+.sort{
+  padding-right: 60px;
+  padding-left: 17%;
+  padding-bottom: 10px;
+}
+.task {
+    display: flex;
+    border-radius: 5px;
+  align-items: center;
+  margin-bottom: 4px;
+  width: 560px;
+  height: 25px; 
+  background-color: #72a060;
+}
